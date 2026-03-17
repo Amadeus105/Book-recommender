@@ -1,0 +1,6 @@
+data/similarity_matrix.pkl
+data/books.db
+venv/
+__pycache__/
+*.pyc
+
